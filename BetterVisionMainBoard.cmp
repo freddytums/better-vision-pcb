@@ -1,0 +1,563 @@
+Cmp-Mod V01 Created by PcbNew   date = 2026-12-01T07:15:00
+
+BeginCmp
+TimeStamp = 94cb4a1c-05c2-44f3-9713-dfdbf1f058ea
+Path = /644543fc-a2e3-46e8-b111-3058aaf1178c
+Reference = FPC1;
+ValeurCmp = AFC01-S22FCA-00;
+IdModule  = JLCImport:AFC01-S22FCA-00;
+EndCmp
+
+BeginCmp
+TimeStamp = 016edcc9-bffa-48d8-a634-77b93518d22f
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/d4454982-5b15-423b-8d6a-1ea44914bdbe
+Reference = U7;
+ValeurCmp = TPS26631PWPR;
+IdModule  = JLCImport:TPS26631PWPR;
+EndCmp
+
+BeginCmp
+TimeStamp = 02ee987b-4b44-4c7a-ac3a-d38349a1e506
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/97a2b873-e819-48e1-af3c-e6f1936d5a61
+Reference = C14;
+ValeurCmp = 220nF 50V;
+IdModule  = JLCImport:CL21B224KBFNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = 031186fb-53ff-43cb-ad42-6a2038605d53
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/a27275de-5f44-4ec2-bbe0-f5a23dcc2414
+Reference = C9;
+ValeurCmp = 47uF 50V;
+IdModule  = JLCImport:RVT1H470M0607;
+EndCmp
+
+BeginCmp
+TimeStamp = 0541218d-b766-453f-be5d-59bedaaf33f2
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/7c5b0968-1826-4654-bc0d-55ab64ebe2a4
+Reference = C5;
+ValeurCmp = 100nF 16V;
+IdModule  = JLCImport:CC0402KRX7R7BB104;
+EndCmp
+
+BeginCmp
+TimeStamp = 0830802f-1fde-41bb-abdc-83bcaa43eebf
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/5c698d40-7408-401a-8dcb-a7971b0b782b
+Reference = R15;
+ValeurCmp = 9.09kΩ;
+IdModule  = JLCImport:0402WGF9091TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = 0d773cc1-c917-4967-8750-4f3dad09872f
+Path = /0425b111-ef4e-4a0f-b57a-1c56c61c11fa
+Reference = CN2;
+ValeurCmp = SM04B-SRSS-TB_LF_SN;
+IdModule  = JLCImport:SM04B-SRSS-TB_LF_SN;
+EndCmp
+
+BeginCmp
+TimeStamp = 170bdd4f-e787-4c52-af66-87021d0a677e
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/c26f1692-33c7-4603-94a7-f9826f78fa39
+Reference = R13;
+ValeurCmp = 22.6kΩ;
+IdModule  = JLCImport:0402WGF2262TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = 174d0eda-ed12-460a-b1b7-a5e67f953f5e
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/6248a18c-bf29-44a7-affd-b84051cd35b3
+Reference = Q1;
+ValeurCmp = 2N7002;
+IdModule  = JLCImport:2N7002;
+EndCmp
+
+BeginCmp
+TimeStamp = 1c3fc0d8-f765-44bd-9e12-4fcd0c036d7a
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/e43b3a55-a668-45a5-90d2-3f9ea7e76074
+Reference = R22;
+ValeurCmp = 36.5kΩ;
+IdModule  = JLCImport:0402WGF3652TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = 20385de7-092f-4d11-898e-836142c6ae45
+Path = /a02b060d-3954-4427-b397-c148cd7d811d
+Reference = SW1;
+ValeurCmp = TS665ZJ;
+IdModule  = JLCImport:TS665ZJ;
+EndCmp
+
+BeginCmp
+TimeStamp = 294d9fcc-08a7-4775-97a3-41bd7745dcb5
+Path = /69fac105-0d9d-408f-a1f4-d2b6942bf0bd/e1c14567-a5e7-4586-9d3c-deae4d2b6229
+Reference = C21;
+ValeurCmp = 10nF 50V;
+IdModule  = JLCImport:CC0402KRX7R9BB103;
+EndCmp
+
+BeginCmp
+TimeStamp = 2cac42dd-42b9-4be9-876b-cfb1b8728fb9
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/905dbf1f-c0d0-4ca8-a347-908b77460ad8
+Reference = C11;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CGA0805X5R226M250MT;
+EndCmp
+
+BeginCmp
+TimeStamp = 2cc0f2c0-7176-4526-b52f-905e29c7d394
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/6ca24307-0c7c-4cce-9430-ad8fc8b5c7bc
+Reference = R27;
+ValeurCmp = 100kΩ;
+IdModule  = JLCImport:RC0402FR-07100KL;
+EndCmp
+
+BeginCmp
+TimeStamp = 32638c23-1599-4cc6-bad2-09d5f5871e4f
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/18ebaded-b6e6-4381-a3a3-bd35f12ad03d
+Reference = C18;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CL32A226KAJNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = 346a05b4-ea28-490f-8e4c-28be6a12a2f3
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/28fd0534-b25d-469e-b6df-f754d9e2fa68
+Reference = R16;
+ValeurCmp = 5.11kΩ;
+IdModule  = JLCImport:CRCW04025K11FKED;
+EndCmp
+
+BeginCmp
+TimeStamp = 37bb1ae7-fb92-43fa-b854-7ca3f6f4fac7
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/727cd0c8-5c2b-4cbc-a8dc-ab06355d68fc
+Reference = R19;
+ValeurCmp = 4.02kΩ;
+IdModule  = JLCImport:RC0402FR-074K02L;
+EndCmp
+
+BeginCmp
+TimeStamp = 3b6af524-a2d6-4ea6-b100-bbee6b1912b5
+Path = /69fac105-0d9d-408f-a1f4-d2b6942bf0bd/4289bf59-6f37-4aaa-b2b0-0427b960ce34
+Reference = C23;
+ValeurCmp = 2.2uF 16V;
+IdModule  = JLCImport:CL10A225KO8NNNC;
+EndCmp
+
+BeginCmp
+TimeStamp = 3d09ec09-a359-46bd-a36c-b3fe62a177f9
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/3fabd547-41fb-4756-ba79-6aa7bd16a775
+Reference = C12;
+ValeurCmp = 10uF 50V;
+IdModule  = JLCImport:CL31B106KBHNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = 450607f4-ab3e-4254-b67b-8bc1ae4fd7f8
+Path = /69fac105-0d9d-408f-a1f4-d2b6942bf0bd/d11b0709-b778-40ca-903b-3626f20f97c4
+Reference = C22;
+ValeurCmp = 1uF 16V;
+IdModule  = JLCImport:CC0402KRX5R7BB105;
+EndCmp
+
+BeginCmp
+TimeStamp = 4536c9c6-4afb-4e04-8ee7-ddf23b44e221
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/bd6412ab-552b-4bb4-91a6-2a16c8faa0b5
+Reference = C6;
+ValeurCmp = 10uF 35V;
+IdModule  = JLCImport:CGA0805X5R106K350MT;
+EndCmp
+
+BeginCmp
+TimeStamp = 4899cf8d-334f-43a2-8c12-09ff99fbbfa5
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/570be2fa-b2c9-4b1b-9036-12f372f360c4
+Reference = R8;
+ValeurCmp = 10.5kΩ;
+IdModule  = JLCImport:FRC0402F1052TS;
+EndCmp
+
+BeginCmp
+TimeStamp = 4a57268f-7f47-4102-a416-aa1e1caff9c8
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/fd182ce3-1928-4d1f-a4e1-8313cc55b363
+Reference = C24;
+ValeurCmp = 100nF 50V;
+IdModule  = JLCImport:CC0603KRX7R9BB104;
+EndCmp
+
+BeginCmp
+TimeStamp = 4e2dde36-52f7-483e-a7e4-cc3a7b49ee0b
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/13324e4e-1b9a-43a2-9f1b-8496fffffbac
+Reference = C17;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CL32A226KAJNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = 50d1e127-cb18-4be8-abe8-5d8eba187402
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/10ceb235-ac0c-403a-86ed-e7d67c67e7af
+Reference = C15;
+ValeurCmp = 100nF 16V;
+IdModule  = JLCImport:CC0402KRX7R7BB104;
+EndCmp
+
+BeginCmp
+TimeStamp = 54125ce9-e840-4143-afae-4ac7f813df25
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/32ee7882-d622-4bdf-8fbe-1c3b053240da
+Reference = R14;
+ValeurCmp = 5.11kΩ;
+IdModule  = JLCImport:CRCW04025K11FKED;
+EndCmp
+
+BeginCmp
+TimeStamp = 5441c9bf-4552-4796-82aa-420756ff892d
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/a10a8c0a-47e1-40d8-b649-7f93f0985e10
+Reference = C8;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CGA0805X5R226M250MT;
+EndCmp
+
+BeginCmp
+TimeStamp = 593e2525-8057-46ed-9649-780e5ab57adb
+Path = /62207870-1c06-48be-868d-b4c8b2faecbd
+Reference = R3;
+ValeurCmp = 10kΩ;
+IdModule  = JLCImport:RC0402FR-0710KL;
+EndCmp
+
+BeginCmp
+TimeStamp = 5b9a4bab-4301-4ccc-a430-bd145b743777
+Path = /69fac105-0d9d-408f-a1f4-d2b6942bf0bd/69b5fb8f-9d0f-4a28-9145-5554626683e7
+Reference = U9;
+ValeurCmp = ICM-42688-P;
+IdModule  = JLCImport:ICM-42688-P;
+EndCmp
+
+BeginCmp
+TimeStamp = 5c939d26-7eef-4cf6-a8c6-b8d0dd2a7be2
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/a57376a5-5a1d-4c88-acb1-70c82243b56f
+Reference = U8;
+ValeurCmp = LMR33640ADDAR;
+IdModule  = JLCImport:LMR33640ADDAR;
+EndCmp
+
+BeginCmp
+TimeStamp = 6022a1ec-9441-4031-bf0b-6ff03c12c8f5
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/c55b6dd1-37e2-476f-9c55-eee5662353c8
+Reference = R10;
+ValeurCmp = 442kΩ;
+IdModule  = JLCImport:0402WGF4423TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = 64aa776c-d4e5-4804-900b-14c07db92ad7
+Path = /95c9be13-bb25-4945-8336-28c637cc6246
+Reference = CN1;
+ValeurCmp = SM04B-SRSS-TB_LF_SN;
+IdModule  = JLCImport:SM04B-SRSS-TB_LF_SN;
+EndCmp
+
+BeginCmp
+TimeStamp = 675b5a2a-125e-4584-92ff-fd397903d8c9
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/4f56d178-1494-40db-a645-0b04471aefa4
+Reference = R17;
+ValeurCmp = 22.6kΩ;
+IdModule  = JLCImport:0402WGF2262TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = 6a4fab6b-e7ae-4c50-bb85-18c572048b7e
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/3fbaf219-ed1a-4e98-9f14-58959ba89ff1
+Reference = C3;
+ValeurCmp = 10uF 35V;
+IdModule  = JLCImport:CGA0805X5R106K350MT;
+EndCmp
+
+BeginCmp
+TimeStamp = 70f06c7a-83a2-4365-a1ab-f8bb3c07dec9
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/7bb98ea7-9e12-415c-93c2-1f82b372a0d1
+Reference = R7;
+ValeurCmp = 68.1kΩ;
+IdModule  = JLCImport:FRC0402F6812TS;
+EndCmp
+
+BeginCmp
+TimeStamp = 76ef7c26-2a84-4f6b-b044-f83fe0e9d0ed
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/304c0935-83da-4c80-a143-b6254ab135b4
+Reference = R21;
+ValeurCmp = 100kΩ;
+IdModule  = JLCImport:RC0402FR-07100KL;
+EndCmp
+
+BeginCmp
+TimeStamp = 7703b58a-5d97-4e32-bea0-e35a0a6a3d48
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/11485f9a-0b6e-4599-8bb3-39552220c807
+Reference = C19;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CL32A226KAJNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = 7fbd89a7-cfdf-4ced-92ca-8d0b2dcdf46f
+Path = /15139213-ac8c-44a7-aefb-e1c50af6cd49
+Reference = D1;
+ValeurCmp = USBLC6-4SC6;
+IdModule  = JLCImport:USBLC6-4SC6;
+EndCmp
+
+BeginCmp
+TimeStamp = 84696599-25eb-43d2-9e64-6b138f404377
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/2724436b-b5af-4ee4-9135-f578a192471f
+Reference = R11;
+ValeurCmp = 69.8kΩ;
+IdModule  = JLCImport:FRC0402F6982TS;
+EndCmp
+
+BeginCmp
+TimeStamp = 891f3248-4032-4796-9751-cf3326eac1a4
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/032af755-9b6f-4424-bc96-3ef6cc1ab7fa
+Reference = R18;
+ValeurCmp = 5.11kΩ;
+IdModule  = JLCImport:CRCW04025K11FKED;
+EndCmp
+
+BeginCmp
+TimeStamp = 8dd33fd0-3430-4b26-9031-4fb53b8e736c
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/ca213906-21f3-4485-ba72-c0830e2c6670
+Reference = D4;
+ValeurCmp = SS24;
+IdModule  = JLCImport:SS24;
+EndCmp
+
+BeginCmp
+TimeStamp = 8ecec9f6-a913-4213-b5eb-bbfe12684bdf
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/2a9f3125-1ef2-49a7-9ba5-cb13ec8cee12
+Reference = U6;
+ValeurCmp = TPS2121RUXR;
+IdModule  = JLCImport:TPS2121RUXR;
+EndCmp
+
+BeginCmp
+TimeStamp = 97f1e7b6-14ec-43bd-8f0c-614b446bb826
+Path = /9d3e6f9c-897f-4fef-90b3-327c0b889b3b
+Reference = U1;
+ValeurCmp = SN74LVC1T45DCKR;
+IdModule  = JLCImport:SN74LVC1T45DCKR;
+EndCmp
+
+BeginCmp
+TimeStamp = 98afed3f-7773-44eb-bc5e-e25f8ad55193
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/2c25955f-9527-4929-aa6f-b5e427c4fefd
+Reference = R20;
+ValeurCmp = 29.8kΩ;
+IdModule  = JLCImport:ARG03BTC2982N;
+EndCmp
+
+BeginCmp
+TimeStamp = 9dc7b0d1-5770-4804-98fd-5ffabd9aa4e8
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/24a962ed-c0b8-4565-9459-4c0b98a1f785
+Reference = R9;
+ValeurCmp = 5.11kΩ;
+IdModule  = JLCImport:CRCW04025K11FKED;
+EndCmp
+
+BeginCmp
+TimeStamp = a451bed0-73ea-4f56-8b47-0aa7f9157e99
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/58a317d1-7a39-4bde-9457-8667b0038e1a
+Reference = L1;
+ValeurCmp = 6.8uH 7A;
+IdModule  = JLCImport:ZEMS0730-6R8M;
+EndCmp
+
+BeginCmp
+TimeStamp = ac0141f1-6b69-4b12-ad92-26332badf0b8
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/0caa9ea1-b6fb-42ae-8aee-b2258f4c325b
+Reference = C10;
+ValeurCmp = 10uF 50V;
+IdModule  = JLCImport:CL31B106KBHNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = ac8d8a8c-4c71-45a2-99c0-68dfab6e38f4
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/d54afe49-63a5-4cab-988e-45fb8fed8dc7
+Reference = R12;
+ValeurCmp = 40.2kΩ;
+IdModule  = JLCImport:RC0402FR-0740K2L;
+EndCmp
+
+BeginCmp
+TimeStamp = b0b3b930-c7c7-4c2f-a93e-796f711dcb20
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/cc818bbe-4722-4ea8-8320-40ce7c3fe1bd
+Reference = R6;
+ValeurCmp = 100kΩ;
+IdModule  = JLCImport:RC0402FR-07100KL;
+EndCmp
+
+BeginCmp
+TimeStamp = b6e2ba70-9fbf-4d4c-a994-f8c65945fa28
+Path = /1a5bdd17-9054-48df-b6b7-e2b242444a12
+Reference = U2;
+ValeurCmp = GT-USB-7010ASV;
+IdModule  = JLCImport:GT-USB-7010ASV;
+EndCmp
+
+BeginCmp
+TimeStamp = b975f648-461c-4b9b-8e66-e0c8075d0faf
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/5b0cbcb2-3aa9-4792-bd48-882a314a0432
+Reference = C16;
+ValeurCmp = 1uF 16V;
+IdModule  = JLCImport:CC0402KRX5R7BB105;
+EndCmp
+
+BeginCmp
+TimeStamp = ba5fb52b-2760-4c23-8be6-87b43d3738fc
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/f278ef09-470e-4e92-b973-6edb2711c6a5
+Reference = R28;
+ValeurCmp = 24.3kΩ;
+IdModule  = JLCImport:0402WGF2432TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = bdb17454-a13f-4573-95ad-33836c552b83
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/0d416e7c-b2e1-4c8b-a566-436c05553f45
+Reference = R25;
+ValeurCmp = 36.5kΩ;
+IdModule  = JLCImport:0402WGF3652TCE;
+EndCmp
+
+BeginCmp
+TimeStamp = be87a44d-32f9-4e04-b4e3-c57b19c7feb5
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/b1c45d23-f3b2-4b0e-b3d6-ef9078aa45e5
+Reference = C7;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CGA0805X5R226M250MT;
+EndCmp
+
+BeginCmp
+TimeStamp = bf957d00-bceb-4c49-b779-1941b8f2efbc
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/31391219-be66-45c9-aa83-81e80b5f2b8c
+Reference = C4;
+ValeurCmp = 10nF 50V;
+IdModule  = JLCImport:CC0402KRX7R9BB103;
+EndCmp
+
+BeginCmp
+TimeStamp = c224862a-3022-4e2b-9a3c-92713d5416fc
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/948f71fa-a102-4a3d-9aea-bcf11f78a6fc
+Reference = C20;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CL32A226KAJNNNE;
+EndCmp
+
+BeginCmp
+TimeStamp = c9774c22-090e-48dd-9238-5383712b2de8
+Path = /bc15680a-c119-493a-99f0-cf6b49ac8506
+Reference = U10;
+ValeurCmp = SN74LVC1T45DCKR;
+IdModule  = JLCImport:SN74LVC1T45DCKR;
+EndCmp
+
+BeginCmp
+TimeStamp = cbbefff9-e546-4d6c-af87-641ab5c63fb6
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/ca0e04bc-990b-42cc-8b80-a366d78f1e30
+Reference = Q2;
+ValeurCmp = BSC012N06NSATMA1;
+IdModule  = JLCImport:BSC012N06NSATMA1;
+EndCmp
+
+BeginCmp
+TimeStamp = ccbc0668-d6ad-48f6-9684-290a1dbea478
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/cfefb0b7-6c66-40b9-9760-9fff16418b44
+Reference = R26;
+ValeurCmp = 10kΩ;
+IdModule  = JLCImport:RC0402FR-0710KL;
+EndCmp
+
+BeginCmp
+TimeStamp = d4b7d3e3-ade2-46dd-92c5-ce89456f5f08
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/358d3db2-7a2c-43f4-a42f-89b6d36b8e0d
+Reference = U5;
+ValeurCmp = JL212R-50002B01;
+IdModule  = JLCImport:JL212R-50002B01;
+EndCmp
+
+BeginCmp
+TimeStamp = d780f2ff-45ed-4fe5-b58b-b95187d06d9a
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/738ee35b-5ebc-4108-8903-f88afb918831
+Reference = R23;
+ValeurCmp = 10kΩ;
+IdModule  = JLCImport:RC0402FR-0710KL;
+EndCmp
+
+BeginCmp
+TimeStamp = e014f8a6-57c6-4ad9-8ac6-a440c7aa70c2
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/abf66990-9265-4b53-94e1-f49b340e9a1d
+Reference = D3;
+ValeurCmp = BZT52C4V7_C173408;
+IdModule  = JLCImport:BZT52C4V7_C173408;
+EndCmp
+
+BeginCmp
+TimeStamp = e236cffa-fa8b-4e20-be23-a438c166063e
+Path = /bf7a9622-6d09-43ef-88a6-c9c9c34978d6
+Reference = LED1;
+ValeurCmp = XL-2835RGBC-KS;
+IdModule  = JLCImport:XL-2835RGBC-KS;
+EndCmp
+
+BeginCmp
+TimeStamp = edb9c601-a8cc-4e31-af4d-8fb9be26d62f
+Path = /aea0d40f-a046-4b5a-abc9-328098e86837
+Reference = R1;
+ValeurCmp = 1kΩ;
+IdModule  = JLCImport:RC0402FR-071KL;
+EndCmp
+
+BeginCmp
+TimeStamp = ee969e24-6433-417b-9d1a-48df83afd444
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/ebcc1731-f9b0-4f2f-9736-a89adc9915f9
+Reference = C2;
+ValeurCmp = 1uF 50V;
+IdModule  = JLCImport:CL10A105KB8NNNC;
+EndCmp
+
+BeginCmp
+TimeStamp = eff978aa-e2af-4bfd-aa65-ce99b04e99e0
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/8e42766c-9b5e-438f-99d7-2b340588f336
+Reference = R24;
+ValeurCmp = 100kΩ;
+IdModule  = JLCImport:RC0402FR-07100KL;
+EndCmp
+
+BeginCmp
+TimeStamp = f61272c5-565d-4d17-a5ae-dd2a0afc9e1a
+Path = /c0c2a39a-d087-41e9-92ce-6f0e673b1fba
+Reference = R2;
+ValeurCmp = 10kΩ;
+IdModule  = JLCImport:RC0402FR-0710KL;
+EndCmp
+
+BeginCmp
+TimeStamp = fc6a2d55-6126-4417-870b-9cb2ef13234b
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/e94c49e7-4b31-426d-b559-a58f5747da13
+Reference = C13;
+ValeurCmp = 22uF 25V;
+IdModule  = JLCImport:CGA0805X5R226M250MT;
+EndCmp
+
+BeginCmp
+TimeStamp = fd39d079-5ad7-4b8a-9786-193d2fb966d9
+Path = /ad05195d-9bb9-43d0-819a-9ba5f7ffc1ca/5532edb3-4803-4dd3-ab53-078386cfd8a3
+Reference = D2;
+ValeurCmp = SMCJ16CA_C41411764;
+IdModule  = JLCImport:SMCJ16CA_C41411764;
+EndCmp
+
+BeginCmp
+TimeStamp = e6aeb6a4-7b5d-4bdd-a44e-336e4210d058
+Path = /88184df1-39b4-486d-8d94-4785f19de1b4
+Reference = Module1;
+ValeurCmp = ComputeModule5-CM5;
+IdModule  = CM5IO:Raspberry-Pi-5-Compute-Module;
+EndCmp
+
+EndListe

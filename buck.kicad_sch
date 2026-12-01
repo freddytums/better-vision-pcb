@@ -7391,6 +7391,12 @@
 		(uuid "20421449-cd3b-4ca7-bb0b-d78824a72085")
 	)
 	(junction
+		(at 43.18 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21e170d6-52d1-4b6a-bc2c-73a2de2bc0fb")
+	)
+	(junction
 		(at 148.59 193.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7499,12 +7505,6 @@
 		(uuid "52a92ffd-ee5c-49ac-944d-4c2f1f784cd6")
 	)
 	(junction
-		(at 43.18 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "58031a32-2697-4619-8b2a-a0b46a165c0c")
-	)
-	(junction
 		(at 161.29 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7521,12 +7521,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6478ea47-d864-4242-bd4c-f555e223d04a")
-	)
-	(junction
-		(at 40.64 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64c5aa7c-12c4-45e3-8bb7-55875b5e4c7b")
 	)
 	(junction
 		(at 109.22 107.95)
@@ -7625,16 +7619,16 @@
 		(uuid "a548fbf2-ce16-4101-ae9c-e1b5558258f2")
 	)
 	(junction
-		(at 40.64 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a9bd6198-3f29-4ab1-a376-a78b85f7b2cd")
-	)
-	(junction
 		(at 148.59 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aaac8460-3d99-4b56-bcca-eb22d70d336b")
+	)
+	(junction
+		(at 40.64 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4ce2ed6-251e-4162-98fe-8aa460196d20")
 	)
 	(junction
 		(at 381 68.58)
@@ -7707,6 +7701,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf75169c-8bb6-4b98-838d-24c1a3c84864")
+	)
+	(junction
+		(at 40.64 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d37cc1d7-6560-49bf-967e-2ea75dfdc871")
 	)
 	(junction
 		(at 224.79 187.96)
@@ -12515,6 +12515,7 @@
 	(symbol
 		(lib_id "JLCImport:JL212R-50002B01")
 		(at 41.91 55.88 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12522,10 +12523,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "358d3db2-7a2c-43f4-a42f-89b6d36b8e0d")
 		(property "Reference" "U5"
-			(at 46.99 54.6099 90)
+			(at 46.99 57.1501 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12536,7 +12536,7 @@
 			)
 		)
 		(property "Value" "JL212R-50002B01"
-			(at 46.99 57.1499 90)
+			(at 46.99 54.6101 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

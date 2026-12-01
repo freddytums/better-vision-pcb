@@ -7262,12 +7262,6 @@
 		(uuid "c8168a08-dae1-4ed9-8314-c8e166f037fb")
 	)
 	(junction
-		(at 271.78 218.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbaac936-078f-45cd-9bf0-6fce1abc06eb")
-	)
-	(junction
 		(at 110.49 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7316,6 +7310,10 @@
 	(no_connect
 		(at 41.91 48.26)
 		(uuid "0ed2c84a-0a02-4499-ad34-08c9094ce813")
+	)
+	(no_connect
+		(at 279.4 233.68)
+		(uuid "10247bae-7924-4311-b294-50e88e63131f")
 	)
 	(no_connect
 		(at 147.32 124.46)
@@ -7500,6 +7498,10 @@
 	(no_connect
 		(at 208.28 101.6)
 		(uuid "7a57fc62-baba-4bef-8a4b-b5fd626f60e6")
+	)
+	(no_connect
+		(at 279.4 218.44)
+		(uuid "7a8ac6f6-1983-48ed-8ce5-73f9d0f793e2")
 	)
 	(no_connect
 		(at 147.32 58.42)
@@ -8175,16 +8177,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 233.68) (xy 279.4 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52421155-2ba5-4a6f-b5e7-9a01b371305d")
-	)
-	(wire
-		(pts
 			(xy 378.46 78.74) (xy 381 78.74)
 		)
 		(stroke
@@ -8392,16 +8384,6 @@
 			(type default)
 		)
 		(uuid "70e068c3-5bed-4cf4-8a85-ecd253e3d7b2")
-	)
-	(wire
-		(pts
-			(xy 271.78 218.44) (xy 271.78 233.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "725e3037-6fe1-4b3f-8d0a-d6380c3852de")
 	)
 	(wire
 		(pts
@@ -8652,16 +8634,6 @@
 			(type default)
 		)
 		(uuid "9d363bf0-78e3-4b47-95ef-818b6d63c838")
-	)
-	(wire
-		(pts
-			(xy 267.97 218.44) (xy 271.78 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d4ebe12-5411-4220-9f48-9c2b74cb0058")
 	)
 	(wire
 		(pts
@@ -9092,16 +9064,6 @@
 			(type solid)
 		)
 		(uuid "e4ee2a8f-abf0-4564-820e-859c90d2b646")
-	)
-	(wire
-		(pts
-			(xy 271.78 218.44) (xy 279.4 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e72e12e7-a68b-4a66-9dbd-d52b63274700")
 	)
 	(wire
 		(pts
@@ -9602,16 +9564,6 @@
 			(justify left bottom)
 		)
 		(uuid "d78d813c-6930-4d9a-9e3b-1b181e4b6a2f")
-	)
-	(label "SBU1{slash}SBU2"
-		(at 267.97 218.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d8c05414-2eae-4431-963f-7165e75de3a7")
 	)
 	(label "DPHY0_C_N"
 		(at 364.49 50.8 0)
